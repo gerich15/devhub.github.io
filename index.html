@@ -1,0 +1,806 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DevHub - Школа программирования</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/themes.css">
+    <link rel="stylesheet" href="styles/animations.css">
+    <link rel="stylesheet" href="styles/responsive.css">
+</head>
+<body>
+    <!-- Loader -->
+    <div class="loader" id="loader">
+        <div class="loader-content">
+            <div class="loader-logo">&lt;DevHub/&gt;</div>
+            <div class="loader-bar"><div class="loader-progress"></div></div>
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container header-container">
+            <a href="#" class="logo">
+                <span class="logo-bracket">&lt;</span>
+                <span class="logo-text">DevHub</span>
+                <span class="logo-bracket">/&gt;</span>
+            </a>
+            
+            <nav class="nav" id="nav">
+                <ul class="nav-list">
+                    <li><a href="#hero" class="nav-link active" data-i18n="nav.home">Главная</a></li>
+                    <li><a href="#courses" class="nav-link" data-i18n="nav.courses">Курсы</a></li>
+                    <li><a href="#teachers" class="nav-link" data-i18n="nav.teachers">Преподаватели</a></li>
+                    <li><a href="#reviews" class="nav-link" data-i18n="nav.reviews">Отзывы</a></li>
+                    <li><a href="#pricing" class="nav-link" data-i18n="nav.pricing">Цены</a></li>
+                    <li><a href="#contact" class="nav-link" data-i18n="nav.contact">Контакты</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+                    <svg class="theme-icon sun" viewBox="0 0 24 24"><path d="M12 3V1m0 22v-2M4.22 4.22l1.42 1.42m12.72 12.72l1.42 1.42M1 12h2m18 0h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42M12 6a6 6 0 100 12 6 6 0 000-12z"/></svg>
+                    <svg class="theme-icon moon" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>
+                </button>
+                
+                <button class="lang-toggle" id="langToggle">
+                    <span class="lang-flag">🇷🇺</span>
+                    <span class="lang-text">RU</span>
+                </button>
+
+                <a href="#apply" class="btn btn-primary header-cta" data-i18n="nav.tryFree">Попробовать бесплатно</a>
+                
+                <button class="burger" id="burger" aria-label="Menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-particles" id="heroParticles"></div>
+        <div class="container hero-container">
+            <div class="hero-content">
+                <h1 class="hero-title">
+                    <span class="hero-title-line" data-i18n="hero.title1">DevHub:</span>
+                    <span class="hero-title-line typing" id="typingText"></span>
+                </h1>
+                <p class="hero-subtitle" data-i18n="hero.subtitle">Освой востребованную профессию с нуля. 70% практики, менторская поддержка, трудоустройство.</p>
+                
+                <div class="hero-buttons">
+                    <a href="#courses" class="btn btn-primary btn-lg" data-i18n="hero.chooseCourse">Выбрать курс</a>
+                    <a href="#apply" class="btn btn-outline btn-lg" data-i18n="hero.freeLesson">Бесплатный урок</a>
+                </div>
+
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="15000">0</span>
+                        <span class="stat-label" data-i18n="hero.stats.students">студентов</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="8500">0</span>
+                        <span class="stat-label" data-i18n="hero.stats.graduates">выпускников</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="94">0</span>
+                        <span class="stat-percent">%</span>
+                        <span class="stat-label" data-i18n="hero.stats.employment">трудоустройство</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Tech Marquee -->
+        <div class="tech-marquee">
+            <div class="marquee-track">
+                <div class="marquee-content">
+                    <div class="tech-item"><span class="tech-icon">⚡</span> JavaScript</div>
+                    <div class="tech-item"><span class="tech-icon">🐍</span> Python</div>
+                    <div class="tech-item"><span class="tech-icon">🎨</span> CSS/HTML</div>
+                    <div class="tech-item"><span class="tech-icon">⚛️</span> React</div>
+                    <div class="tech-item"><span class="tech-icon">🟢</span> Node.js</div>
+                    <div class="tech-item"><span class="tech-icon">☕</span> Java</div>
+                    <div class="tech-item"><span class="tech-icon">⚙️</span> C++</div>
+                    <div class="tech-item"><span class="tech-icon">🗃️</span> SQL</div>
+                    <div class="tech-item"><span class="tech-icon">🔷</span> TypeScript</div>
+                    <div class="tech-item"><span class="tech-icon">🐳</span> Docker</div>
+                </div>
+                <div class="marquee-content">
+                    <div class="tech-item"><span class="tech-icon">⚡</span> JavaScript</div>
+                    <div class="tech-item"><span class="tech-icon">🐍</span> Python</div>
+                    <div class="tech-item"><span class="tech-icon">🎨</span> CSS/HTML</div>
+                    <div class="tech-item"><span class="tech-icon">⚛️</span> React</div>
+                    <div class="tech-item"><span class="tech-icon">🟢</span> Node.js</div>
+                    <div class="tech-item"><span class="tech-icon">☕</span> Java</div>
+                    <div class="tech-item"><span class="tech-icon">⚙️</span> C++</div>
+                    <div class="tech-item"><span class="tech-icon">🗃️</span> SQL</div>
+                    <div class="tech-item"><span class="tech-icon">🔷</span> TypeScript</div>
+                    <div class="tech-item"><span class="tech-icon">🐳</span> Docker</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Code Editor Section -->
+    <section class="code-editor-section" id="codeEditor">
+        <div class="container">
+            <h2 class="section-title" data-i18n="codeEditor.title">Попробуй код прямо сейчас</h2>
+            <p class="section-subtitle" data-i18n="codeEditor.subtitle">Интерактивные примеры на разных языках программирования</p>
+            
+            <div class="code-editor-wrapper">
+                <div class="code-tabs">
+                    <button class="code-tab active" data-lang="javascript">
+                        <span class="tab-icon">⚡</span> JavaScript
+                    </button>
+                    <button class="code-tab" data-lang="python">
+                        <span class="tab-icon">🐍</span> Python
+                    </button>
+                    <button class="code-tab" data-lang="css">
+                        <span class="tab-icon">🎨</span> CSS
+                    </button>
+                </div>
+                
+                <div class="code-editor-container">
+                    <div class="code-editor">
+                        <div class="editor-header">
+                            <div class="editor-dots">
+                                <span class="dot red"></span>
+                                <span class="dot yellow"></span>
+                                <span class="dot green"></span>
+                            </div>
+                            <span class="editor-filename" id="editorFilename">script.js</span>
+                        </div>
+                        <div class="editor-body">
+                            <div class="line-numbers" id="lineNumbers"></div>
+                            <textarea class="code-input" id="codeInput" spellcheck="false"></textarea>
+                            <pre class="code-highlight" id="codeHighlight"></pre>
+                        </div>
+                    </div>
+                    
+                    <div class="code-output">
+                        <div class="output-header">
+                            <span data-i18n="codeEditor.output">Результат</span>
+                            <button class="run-btn" id="runCode">
+                                <span class="run-icon">▶</span>
+                                <span data-i18n="codeEditor.run">Выполнить</span>
+                            </button>
+                        </div>
+                        <div class="output-body" id="codeOutput">
+                            <div class="output-placeholder" data-i18n="codeEditor.placeholder">Нажмите "Выполнить" для запуска кода</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Courses Section -->
+    <section class="courses-section" id="courses">
+        <div class="container">
+            <h2 class="section-title" data-i18n="courses.title">Наши курсы</h2>
+            <p class="section-subtitle" data-i18n="courses.subtitle">Выберите направление и начните путь в IT</p>
+            
+            <div class="courses-slider-wrapper">
+                <button class="slider-arrow slider-prev" id="coursesPrev">
+                    <svg viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></svg>
+                </button>
+                
+                <div class="courses-slider" id="coursesSlider">
+                    <div class="courses-track" id="coursesTrack">
+                        <!-- Course cards will be generated by JS -->
+                    </div>
+                </div>
+                
+                <button class="slider-arrow slider-next" id="coursesNext">
+                    <svg viewBox="0 0 24 24"><path d="M9 18l6-6-6-6"/></svg>
+                </button>
+            </div>
+            
+            <div class="slider-dots" id="sliderDots"></div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-content">
+                    <h2 class="section-title" data-i18n="about.title">О школе DevHub</h2>
+                    <p class="about-text" data-i18n="about.text1">DevHub — это современная школа программирования, основанная в 2018 году. Мы верим, что каждый может стать разработчиком при правильном подходе к обучению.</p>
+                    <p class="about-text" data-i18n="about.text2">Наша методология основана на практике: 70% времени студенты пишут код, работают над реальными проектами и получают обратную связь от менторов.</p>
+                    
+                    <div class="methodology">
+                        <div class="method-item">
+                            <div class="method-circle">
+                                <svg class="method-progress" viewBox="0 0 36 36">
+                                    <path class="method-bg" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831"/>
+                                    <path class="method-fill" stroke-dasharray="70, 100" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831"/>
+                                </svg>
+                                <span class="method-percent">70%</span>
+                            </div>
+                            <span class="method-label" data-i18n="about.practice">Практика</span>
+                        </div>
+                        <div class="method-item">
+                            <div class="method-circle">
+                                <svg class="method-progress" viewBox="0 0 36 36">
+                                    <path class="method-bg" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831"/>
+                                    <path class="method-fill" stroke-dasharray="30, 100" d="M18 2.0845 a 15.9155 15.9155 0 0 1 0 31.831 a 15.9155 15.9155 0 0 1 0 -31.831"/>
+                                </svg>
+                                <span class="method-percent">30%</span>
+                            </div>
+                            <span class="method-label" data-i18n="about.theory">Теория</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="timeline-wrapper">
+                    <h3 class="timeline-title" data-i18n="about.timeline">История развития</h3>
+                    <div class="timeline">
+                        <div class="timeline-item" data-year="2018">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <span class="timeline-year">2018</span>
+                                <p data-i18n="about.year2018">Основание школы, первые 50 студентов</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item" data-year="2019">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <span class="timeline-year">2019</span>
+                                <p data-i18n="about.year2019">Запуск онлайн-платформы</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item" data-year="2020">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <span class="timeline-year">2020</span>
+                                <p data-i18n="about.year2020">5000 студентов, партнерство с IT-компаниями</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item" data-year="2022">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <span class="timeline-year">2022</span>
+                                <p data-i18n="about.year2022">Международная аккредитация</p>
+                            </div>
+                        </div>
+                        <div class="timeline-item" data-year="2024">
+                            <div class="timeline-dot"></div>
+                            <div class="timeline-content">
+                                <span class="timeline-year">2024</span>
+                                <p data-i18n="about.year2024">15000+ студентов, 50+ курсов</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="partners">
+                <h3 class="partners-title" data-i18n="about.partners">Наши партнеры</h3>
+                <div class="partners-grid">
+                    <div class="partner-item">Google</div>
+                    <div class="partner-item">Microsoft</div>
+                    <div class="partner-item">Yandex</div>
+                    <div class="partner-item">VK</div>
+                    <div class="partner-item">Sber</div>
+                    <div class="partner-item">Tinkoff</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Teachers Section -->
+    <section class="teachers-section" id="teachers">
+        <div class="container">
+            <h2 class="section-title" data-i18n="teachers.title">Наши преподаватели</h2>
+            <p class="section-subtitle" data-i18n="teachers.subtitle">Эксперты с опытом работы в ведущих IT-компаниях</p>
+            
+            <div class="teachers-grid" id="teachersGrid">
+                <!-- Teachers will be generated by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Interactive Background Section -->
+    <section class="interactive-bg-section" id="interactiveBg">
+        <canvas id="particlesCanvas"></canvas>
+        <div class="code-rain" id="codeRain"></div>
+        <div class="container interactive-content">
+            <h2 class="section-title light" data-i18n="benefits.title">Почему выбирают DevHub?</h2>
+            <div class="benefits-grid">
+                <div class="benefit-card">
+                    <div class="benefit-icon">🎯</div>
+                    <h3 data-i18n="benefits.practice.title">Практический подход</h3>
+                    <p data-i18n="benefits.practice.text">70% времени — работа над реальными проектами</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">👨‍💻</div>
+                    <h3 data-i18n="benefits.mentors.title">Личный ментор</h3>
+                    <p data-i18n="benefits.mentors.text">Индивидуальная поддержка на протяжении всего курса</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">💼</div>
+                    <h3 data-i18n="benefits.job.title">Трудоустройство</h3>
+                    <p data-i18n="benefits.job.text">94% выпускников находят работу за 3 месяца</p>
+                </div>
+                <div class="benefit-card">
+                    <div class="benefit-icon">📚</div>
+                    <h3 data-i18n="benefits.access.title">Вечный доступ</h3>
+                    <p data-i18n="benefits.access.text">Доступ к материалам курса навсегда</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section class="pricing-section" id="pricing">
+        <div class="container">
+            <h2 class="section-title" data-i18n="pricing.title">Тарифы и цены</h2>
+            <p class="section-subtitle" data-i18n="pricing.subtitle">Выберите подходящий план обучения</p>
+            
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3 class="pricing-name" data-i18n="pricing.basic.name">Базовый</h3>
+                        <div class="pricing-price">
+                            <span class="price-amount">29 900</span>
+                            <span class="price-currency">₽</span>
+                        </div>
+                        <span class="pricing-period" data-i18n="pricing.perMonth">/месяц</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li class="feature-included" data-i18n="pricing.basic.f1">Доступ к видеоурокам</li>
+                        <li class="feature-included" data-i18n="pricing.basic.f2">Практические задания</li>
+                        <li class="feature-included" data-i18n="pricing.basic.f3">Чат поддержки</li>
+                        <li class="feature-excluded" data-i18n="pricing.basic.f4">Личный ментор</li>
+                        <li class="feature-excluded" data-i18n="pricing.basic.f5">Код-ревью</li>
+                        <li class="feature-excluded" data-i18n="pricing.basic.f6">Помощь в трудоустройстве</li>
+                    </ul>
+                    <button class="btn btn-outline pricing-btn" data-i18n="pricing.choose">Выбрать</button>
+                </div>
+                
+                <div class="pricing-card popular">
+                    <div class="popular-badge" data-i18n="pricing.popular">Популярный</div>
+                    <div class="pricing-header">
+                        <h3 class="pricing-name" data-i18n="pricing.pro.name">Про</h3>
+                        <div class="pricing-price">
+                            <span class="price-amount">49 900</span>
+                            <span class="price-currency">₽</span>
+                        </div>
+                        <span class="pricing-period" data-i18n="pricing.perMonth">/месяц</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li class="feature-included" data-i18n="pricing.pro.f1">Всё из Базового</li>
+                        <li class="feature-included" data-i18n="pricing.pro.f2">Личный ментор</li>
+                        <li class="feature-included" data-i18n="pricing.pro.f3">Еженедельный код-ревью</li>
+                        <li class="feature-included" data-i18n="pricing.pro.f4">Реальные проекты</li>
+                        <li class="feature-excluded" data-i18n="pricing.pro.f5">Карьерный консультант</li>
+                        <li class="feature-excluded" data-i18n="pricing.pro.f6">Гарантия трудоустройства</li>
+                    </ul>
+                    <button class="btn btn-primary pricing-btn" data-i18n="pricing.choose">Выбрать</button>
+                </div>
+                
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3 class="pricing-name" data-i18n="pricing.premium.name">Премиум</h3>
+                        <div class="pricing-price">
+                            <span class="price-amount">79 900</span>
+                            <span class="price-currency">₽</span>
+                        </div>
+                        <span class="pricing-period" data-i18n="pricing.perMonth">/месяц</span>
+                    </div>
+                    <ul class="pricing-features">
+                        <li class="feature-included" data-i18n="pricing.premium.f1">Всё из Про</li>
+                        <li class="feature-included" data-i18n="pricing.premium.f2">Карьерный консультант</li>
+                        <li class="feature-included" data-i18n="pricing.premium.f3">Гарантия трудоустройства</li>
+                        <li class="feature-included" data-i18n="pricing.premium.f4">Стажировка в компании</li>
+                        <li class="feature-included" data-i18n="pricing.premium.f5">Сертификат</li>
+                        <li class="feature-included" data-i18n="pricing.premium.f6">Вечный доступ</li>
+                    </ul>
+                    <button class="btn btn-outline pricing-btn" data-i18n="pricing.choose">Выбрать</button>
+                </div>
+            </div>
+            
+            <!-- Calculator -->
+            <div class="calculator-wrapper">
+                <h3 class="calculator-title" data-i18n="pricing.calculator">Калькулятор стоимости</h3>
+                <div class="calculator">
+                    <div class="calc-options">
+                        <div class="calc-option">
+                            <label data-i18n="pricing.calcCourse">Курс:</label>
+                            <select id="calcCourse">
+                                <option value="frontend">Frontend разработка</option>
+                                <option value="backend">Backend разработка</option>
+                                <option value="fullstack">Fullstack разработка</option>
+                                <option value="datascience">Data Science</option>
+                            </select>
+                        </div>
+                        <div class="calc-option">
+                            <label data-i18n="pricing.calcPlan">Тариф:</label>
+                            <select id="calcPlan">
+                                <option value="basic">Базовый</option>
+                                <option value="pro">Про</option>
+                                <option value="premium">Премиум</option>
+                            </select>
+                        </div>
+                        <div class="calc-option">
+                            <label data-i18n="pricing.calcDuration">Срок (месяцев):</label>
+                            <input type="range" id="calcDuration" min="3" max="12" value="6">
+                            <span id="durationValue">6</span>
+                        </div>
+                    </div>
+                    <div class="calc-extras">
+                        <label class="calc-checkbox">
+                            <input type="checkbox" id="extraMentor">
+                            <span data-i18n="pricing.extraMentor">Дополнительные менторские часы (+15 000 ₽)</span>
+                        </label>
+                        <label class="calc-checkbox">
+                            <input type="checkbox" id="extraCareer">
+                            <span data-i18n="pricing.extraCareer">Карьерное сопровождение (+20 000 ₽)</span>
+                        </label>
+                    </div>
+                    <div class="calc-result">
+                        <span data-i18n="pricing.total">Итого:</span>
+                        <span class="calc-total" id="calcTotal">179 400 ₽</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Reviews Section -->
+    <section class="reviews-section" id="reviews">
+        <div class="container">
+            <h2 class="section-title" data-i18n="reviews.title">Отзывы студентов</h2>
+            <div class="reviews-rating">
+                <div class="stars">
+                    <span class="star filled">★</span>
+                    <span class="star filled">★</span>
+                    <span class="star filled">★</span>
+                    <span class="star filled">★</span>
+                    <span class="star filled">★</span>
+                </div>
+                <span class="rating-text">4.9/5 <span data-i18n="reviews.based">на основе</span> 2500+ <span data-i18n="reviews.reviewsCount">отзывов</span></span>
+            </div>
+            
+            <div class="reviews-slider-wrapper">
+                <div class="reviews-slider" id="reviewsSlider">
+                    <!-- Reviews will be generated by JS -->
+                </div>
+                <div class="reviews-nav">
+                    <button class="review-arrow prev" id="reviewPrev">←</button>
+                    <button class="review-arrow next" id="reviewNext">→</button>
+                </div>
+            </div>
+            
+            <div class="video-reviews">
+                <h3 data-i18n="reviews.videoTitle">Видео-отзывы</h3>
+                <div class="video-grid">
+                    <div class="video-card">
+                        <div class="video-thumbnail">
+                            <div class="play-btn">▶</div>
+                            <span class="video-name">Алексей К.</span>
+                        </div>
+                    </div>
+                    <div class="video-card">
+                        <div class="video-thumbnail">
+                            <div class="play-btn">▶</div>
+                            <span class="video-name">Мария С.</span>
+                        </div>
+                    </div>
+                    <div class="video-card">
+                        <div class="video-thumbnail">
+                            <div class="play-btn">▶</div>
+                            <span class="video-name">Дмитрий В.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Application Form -->
+    <section class="apply-section" id="apply">
+        <div class="container">
+            <h2 class="section-title" data-i18n="apply.title">Записаться на курс</h2>
+            <p class="section-subtitle" data-i18n="apply.subtitle">Заполните форму и получите бесплатную консультацию</p>
+            
+            <div class="form-wrapper">
+                <div class="form-progress">
+                    <div class="progress-step active" data-step="1">
+                        <span class="step-number">1</span>
+                        <span class="step-label" data-i18n="apply.step1">Данные</span>
+                    </div>
+                    <div class="progress-line"></div>
+                    <div class="progress-step" data-step="2">
+                        <span class="step-number">2</span>
+                        <span class="step-label" data-i18n="apply.step2">Курс</span>
+                    </div>
+                    <div class="progress-line"></div>
+                    <div class="progress-step" data-step="3">
+                        <span class="step-number">3</span>
+                        <span class="step-label" data-i18n="apply.step3">Подтверждение</span>
+                    </div>
+                </div>
+                
+                <form class="apply-form" id="applyForm">
+                    <!-- Step 1 -->
+                    <div class="form-step active" data-step="1">
+                        <div class="form-group">
+                            <label for="userName" data-i18n="apply.name">Имя</label>
+                            <input type="text" id="userName" required>
+                            <span class="error-message"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="userEmail" data-i18n="apply.email">Email</label>
+                            <input type="email" id="userEmail" required>
+                            <span class="error-message"></span>
+                        </div>
+                        <div class="form-group">
+                            <label for="userPhone" data-i18n="apply.phone">Телефон</label>
+                            <input type="tel" id="userPhone" required>
+                            <span class="error-message"></span>
+                        </div>
+                        <button type="button" class="btn btn-primary form-next" data-i18n="apply.next">Далее</button>
+                    </div>
+                    
+                    <!-- Step 2 -->
+                    <div class="form-step" data-step="2">
+                        <div class="form-group">
+                            <label data-i18n="apply.selectCourse">Выберите курс</label>
+                            <div class="course-select">
+                                <label class="course-option">
+                                    <input type="radio" name="course" value="frontend">
+                                    <span class="course-label">Frontend разработка</span>
+                                </label>
+                                <label class="course-option">
+                                    <input type="radio" name="course" value="backend">
+                                    <span class="course-label">Backend разработка</span>
+                                </label>
+                                <label class="course-option">
+                                    <input type="radio" name="course" value="fullstack">
+                                    <span class="course-label">Fullstack разработка</span>
+                                </label>
+                                <label class="course-option">
+                                    <input type="radio" name="course" value="datascience">
+                                    <span class="course-label">Data Science</span>
+                                </label>
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label data-i18n="apply.experience">Ваш опыт</label>
+                            <select id="userExperience">
+                                <option value="none" data-i18n="apply.expNone">Нет опыта</option>
+                                <option value="beginner" data-i18n="apply.expBeginner">Начинающий</option>
+                                <option value="intermediate" data-i18n="apply.expIntermediate">Средний</option>
+                            </select>
+                        </div>
+                        <div class="form-buttons">
+                            <button type="button" class="btn btn-outline form-prev" data-i18n="apply.back">Назад</button>
+                            <button type="button" class="btn btn-primary form-next" data-i18n="apply.next">Далее</button>
+                        </div>
+                    </div>
+                    
+                    <!-- Step 3 -->
+                    <div class="form-step" data-step="3">
+                        <div class="form-summary">
+                            <h4 data-i18n="apply.summary">Проверьте данные</h4>
+                            <div class="summary-item">
+                                <span data-i18n="apply.name">Имя:</span>
+                                <span id="summaryName"></span>
+                            </div>
+                            <div class="summary-item">
+                                <span>Email:</span>
+                                <span id="summaryEmail"></span>
+                            </div>
+                            <div class="summary-item">
+                                <span data-i18n="apply.phone">Телефон:</span>
+                                <span id="summaryPhone"></span>
+                            </div>
+                            <div class="summary-item">
+                                <span data-i18n="apply.course">Курс:</span>
+                                <span id="summaryCourse"></span>
+                            </div>
+                        </div>
+                        <label class="form-checkbox">
+                            <input type="checkbox" id="agreeTerms" required>
+                            <span data-i18n="apply.agree">Согласен с условиями обработки данных</span>
+                        </label>
+                        <div class="form-buttons">
+                            <button type="button" class="btn btn-outline form-prev" data-i18n="apply.back">Назад</button>
+                            <button type="submit" class="btn btn-primary" data-i18n="apply.submit">Отправить заявку</button>
+                        </div>
+                    </div>
+                    
+                    <!-- Success -->
+                    <div class="form-success" id="formSuccess">
+                        <div class="success-icon">✓</div>
+                        <h3 data-i18n="apply.successTitle">Заявка отправлена!</h3>
+                        <p data-i18n="apply.successText">Мы свяжемся с вами в течение 24 часов</p>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Section -->
+    <section class="faq-section" id="faq">
+        <div class="container">
+            <h2 class="section-title" data-i18n="faq.title">Часто задаваемые вопросы</h2>
+            
+            <div class="faq-search">
+                <input type="text" id="faqSearch" placeholder="Поиск по вопросам..." data-i18n-placeholder="faq.search">
+                <span class="search-icon">🔍</span>
+            </div>
+            
+            <div class="faq-list" id="faqList">
+                <!-- FAQ items will be generated by JS -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Learning Roadmap -->
+    <section class="roadmap-section" id="roadmap">
+        <div class="container">
+            <h2 class="section-title" data-i18n="roadmap.title">Дорожная карта обучения</h2>
+            <p class="section-subtitle" data-i18n="roadmap.subtitle">Ваш путь от новичка до профессионала</p>
+            
+            <div class="roadmap" id="roadmap-visual">
+                <div class="roadmap-path"></div>
+                <div class="roadmap-item" data-stage="1">
+                    <div class="roadmap-node">1</div>
+                    <div class="roadmap-content">
+                        <h4 data-i18n="roadmap.stage1.title">Основы</h4>
+                        <p data-i18n="roadmap.stage1.text">HTML, CSS, базовый JavaScript</p>
+                        <span class="roadmap-duration">1-2 месяца</span>
+                    </div>
+                </div>
+                <div class="roadmap-item" data-stage="2">
+                    <div class="roadmap-node">2</div>
+                    <div class="roadmap-content">
+                        <h4 data-i18n="roadmap.stage2.title">Продвинутый уровень</h4>
+                        <p data-i18n="roadmap.stage2.text">React/Vue, Node.js, базы данных</p>
+                        <span class="roadmap-duration">2-3 месяца</span>
+                    </div>
+                </div>
+                <div class="roadmap-item" data-stage="3">
+                    <div class="roadmap-node">3</div>
+                    <div class="roadmap-content">
+                        <h4 data-i18n="roadmap.stage3.title">Практика</h4>
+                        <p data-i18n="roadmap.stage3.text">Реальные проекты, командная работа</p>
+                        <span class="roadmap-duration">2-3 месяца</span>
+                    </div>
+                </div>
+                <div class="roadmap-item" data-stage="4">
+                    <div class="roadmap-node">4</div>
+                    <div class="roadmap-content">
+                        <h4 data-i18n="roadmap.stage4.title">Трудоустройство</h4>
+                        <p data-i18n="roadmap.stage4.text">Портфолио, собеседования, работа</p>
+                        <span class="roadmap-duration">1 месяц</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer" id="contact">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#" class="footer-logo">
+                        <span>&lt;</span>DevHub<span>/&gt;</span>
+                    </a>
+                    <p class="footer-desc" data-i18n="footer.desc">Школа программирования нового поколения. Обучаем IT-профессиям с 2018 года.</p>
+                    <div class="footer-socials">
+                        <a href="#" class="social-link" aria-label="Telegram">
+                            <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69a.2.2 0 00-.05-.18c-.06-.05-.14-.03-.21-.02-.09.02-1.49.95-4.22 2.79-.4.27-.76.41-1.08.4-.36-.01-1.04-.2-1.55-.37-.63-.2-1.12-.31-1.08-.66.02-.18.27-.36.74-.55 2.92-1.27 4.86-2.11 5.83-2.51 2.78-1.16 3.35-1.36 3.73-1.36.08 0 .27.02.39.12.1.08.13.19.14.27-.01.06.01.24 0 .38z"/></svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="VK">
+                            <svg viewBox="0 0 24 24"><path d="M15.684 0H8.316C1.592 0 0 1.592 0 8.316v7.368C0 22.408 1.592 24 8.316 24h7.368C22.408 24 24 22.408 24 15.684V8.316C24 1.592 22.408 0 15.684 0zm3.692 17.123h-1.744c-.66 0-.864-.525-2.05-1.727-1.033-1-1.49-1.135-1.744-1.135-.356 0-.458.102-.458.593v1.575c0 .424-.135.678-1.253.678-1.846 0-3.896-1.118-5.335-3.202C4.624 10.857 4 8.684 4 8.245c0-.254.102-.491.593-.491h1.744c.44 0 .61.203.78.678.863 2.49 2.303 4.675 2.896 4.675.22 0 .322-.102.322-.66V9.721c-.068-1.186-.695-1.287-.695-1.71 0-.203.17-.407.44-.407h2.744c.373 0 .508.203.508.643v3.473c0 .372.17.508.271.508.22 0 .407-.136.813-.542 1.254-1.406 2.151-3.574 2.151-3.574.119-.254.322-.491.763-.491h1.744c.525 0 .644.27.525.643-.22 1.017-2.354 4.031-2.354 4.031-.186.305-.254.44 0 .78.186.254.796.779 1.203 1.253.745.847 1.32 1.558 1.473 2.05.17.49-.085.744-.576.744z"/></svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="YouTube">
+                            <svg viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="GitHub">
+                            <svg viewBox="0 0 24 24"><path d="M12 0C5.374 0 0 5.373 0 12c0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23A11.509 11.509 0 0112 5.803c1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576C20.566 21.797 24 17.3 24 12c0-6.627-5.373-12-12-12z"/></svg>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <h4 data-i18n="footer.courses">Курсы</h4>
+                    <ul>
+                        <li><a href="#">Frontend разработка</a></li>
+                        <li><a href="#">Backend разработка</a></li>
+                        <li><a href="#">Data Science</a></li>
+                        <li><a href="#">Mobile разработка</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4 data-i18n="footer.company">Компания</h4>
+                    <ul>
+                        <li><a href="#about" data-i18n="footer.aboutUs">О нас</a></li>
+                        <li><a href="#teachers" data-i18n="footer.team">Команда</a></li>
+                        <li><a href="#" data-i18n="footer.careers">Вакансии</a></li>
+                        <li><a href="#" data-i18n="footer.blog">Блог</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact">
+                    <h4 data-i18n="footer.contacts">Контакты</h4>
+                    <p><span>📍</span> Москва, ул. Программистов, 42</p>
+                    <p><span>📞</span> +7 (999) 123-45-67</p>
+                    <p><span>✉️</span> hello@devhub.ru</p>
+                    
+                    <div class="newsletter">
+                        <h5 data-i18n="footer.subscribe">Подписка на новости</h5>
+                        <form class="newsletter-form" id="newsletterForm">
+                            <input type="email" placeholder="Email" required>
+                            <button type="submit">→</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-map" id="map">
+                <div class="map-placeholder">
+                    <div class="map-marker">📍</div>
+                    <p>DevHub Office</p>
+                    <small>Москва, ул. Программистов, 42</small>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>© <span id="currentYear"></span> DevHub. <span data-i18n="footer.rights">Все права защищены.</span></p>
+                <div class="footer-legal">
+                    <a href="#" data-i18n="footer.privacy">Политика конфиденциальности</a>
+                    <a href="#" data-i18n="footer.terms">Условия использования</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Terminal Widget -->
+    <div class="terminal-widget" id="terminalWidget">
+        <div class="terminal-header">
+            <span class="terminal-title">DevHub Terminal</span>
+            <button class="terminal-toggle" id="terminalToggle">_</button>
+        </div>
+        <div class="terminal-body" id="terminalBody">
+            <div class="terminal-output" id="terminalOutput"></div>
+        </div>
+    </div>
+
+    <!-- Bug Game -->
+    <div class="bug-game" id="bugGame">
+        <div class="bug-score">🐛 <span id="bugScore">0</span></div>
+    </div>
+
+    <!-- Student Activity Widget -->
+    <div class="activity-widget" id="activityWidget">
+        <div class="activity-header">
+            <span class="activity-dot"></span>
+            <span data-i18n="activity.title">Сейчас изучают</span>
+        </div>
+        <div class="activity-content" id="activityContent"></div>
+    </div>
+
+    <!-- Scripts -->
+    <script src="scripts/main.js"></script>
+    <script src="scripts/theme-switcher.js"></script>
+    <script src="scripts/language-switcher.js"></script>
+    <script src="scripts/code-editor.js"></script>
+    <script src="scripts/sliders.js"></script>
+    <script src="scripts/particles-background.js"></script>
+</body>
+</html>
+

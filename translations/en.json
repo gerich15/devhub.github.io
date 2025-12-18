@@ -1,0 +1,182 @@
+{
+    "nav": {
+        "home": "Home",
+        "courses": "Courses",
+        "teachers": "Teachers",
+        "reviews": "Reviews",
+        "pricing": "Pricing",
+        "contact": "Contact",
+        "tryFree": "Try for free"
+    },
+    "hero": {
+        "title1": "DevHub:",
+        "subtitle": "Master an in-demand profession from scratch. 70% practice, mentor support, job placement.",
+        "chooseCourse": "Choose course",
+        "freeLesson": "Free lesson",
+        "stats": {
+            "students": "students",
+            "graduates": "graduates",
+            "employment": "employment"
+        }
+    },
+    "codeEditor": {
+        "title": "Try code right now",
+        "subtitle": "Interactive examples in different programming languages",
+        "output": "Output",
+        "run": "Run",
+        "placeholder": "Click \"Run\" to execute the code"
+    },
+    "courses": {
+        "title": "Our courses",
+        "subtitle": "Choose a direction and start your IT journey"
+    },
+    "about": {
+        "title": "About DevHub",
+        "text1": "DevHub is a modern programming school founded in 2018. We believe that everyone can become a developer with the right approach to learning.",
+        "text2": "Our methodology is based on practice: 70% of the time students write code, work on real projects and receive feedback from mentors.",
+        "practice": "Practice",
+        "theory": "Theory",
+        "timeline": "Development history",
+        "year2018": "School founding, first 50 students",
+        "year2019": "Online platform launch",
+        "year2020": "5000 students, IT company partnerships",
+        "year2022": "International accreditation",
+        "year2024": "15000+ students, 50+ courses",
+        "partners": "Our partners"
+    },
+    "teachers": {
+        "title": "Our teachers",
+        "subtitle": "Experts with experience in leading IT companies"
+    },
+    "benefits": {
+        "title": "Why choose DevHub?",
+        "practice": {
+            "title": "Practical approach",
+            "text": "70% of time — working on real projects"
+        },
+        "mentors": {
+            "title": "Personal mentor",
+            "text": "Individual support throughout the course"
+        },
+        "job": {
+            "title": "Job placement",
+            "text": "94% of graduates find jobs within 3 months"
+        },
+        "access": {
+            "title": "Lifetime access",
+            "text": "Access to course materials forever"
+        }
+    },
+    "pricing": {
+        "title": "Plans and pricing",
+        "subtitle": "Choose a suitable learning plan",
+        "popular": "Popular",
+        "perMonth": "/month",
+        "choose": "Choose",
+        "basic": {
+            "name": "Basic",
+            "f1": "Access to video lessons",
+            "f2": "Practice assignments",
+            "f3": "Support chat",
+            "f4": "Personal mentor",
+            "f5": "Code review",
+            "f6": "Job placement help"
+        },
+        "pro": {
+            "name": "Pro",
+            "f1": "Everything from Basic",
+            "f2": "Personal mentor",
+            "f3": "Weekly code review",
+            "f4": "Real projects",
+            "f5": "Career consultant",
+            "f6": "Job guarantee"
+        },
+        "premium": {
+            "name": "Premium",
+            "f1": "Everything from Pro",
+            "f2": "Career consultant",
+            "f3": "Job guarantee",
+            "f4": "Company internship",
+            "f5": "Certificate",
+            "f6": "Lifetime access"
+        },
+        "calculator": "Cost calculator",
+        "calcCourse": "Course:",
+        "calcPlan": "Plan:",
+        "calcDuration": "Duration (months):",
+        "extraMentor": "Additional mentor hours (+15,000 ₽)",
+        "extraCareer": "Career support (+20,000 ₽)",
+        "total": "Total:"
+    },
+    "reviews": {
+        "title": "Student reviews",
+        "based": "based on",
+        "reviewsCount": "reviews",
+        "videoTitle": "Video reviews"
+    },
+    "apply": {
+        "title": "Enroll in a course",
+        "subtitle": "Fill out the form and get a free consultation",
+        "step1": "Data",
+        "step2": "Course",
+        "step3": "Confirmation",
+        "name": "Name",
+        "email": "Email",
+        "phone": "Phone",
+        "selectCourse": "Select course",
+        "experience": "Your experience",
+        "expNone": "No experience",
+        "expBeginner": "Beginner",
+        "expIntermediate": "Intermediate",
+        "next": "Next",
+        "back": "Back",
+        "summary": "Check your data",
+        "course": "Course:",
+        "agree": "I agree to the data processing terms",
+        "submit": "Submit application",
+        "successTitle": "Application sent!",
+        "successText": "We will contact you within 24 hours"
+    },
+    "faq": {
+        "title": "Frequently asked questions",
+        "search": "Search questions..."
+    },
+    "roadmap": {
+        "title": "Learning roadmap",
+        "subtitle": "Your path from beginner to professional",
+        "stage1": {
+            "title": "Basics",
+            "text": "HTML, CSS, basic JavaScript"
+        },
+        "stage2": {
+            "title": "Advanced level",
+            "text": "React/Vue, Node.js, databases"
+        },
+        "stage3": {
+            "title": "Practice",
+            "text": "Real projects, teamwork"
+        },
+        "stage4": {
+            "title": "Employment",
+            "text": "Portfolio, interviews, job"
+        }
+    },
+    "footer": {
+        "desc": "Next generation programming school. Teaching IT professions since 2018.",
+        "courses": "Courses",
+        "company": "Company",
+        "aboutUs": "About us",
+        "team": "Team",
+        "careers": "Careers",
+        "blog": "Blog",
+        "contacts": "Contacts",
+        "subscribe": "Newsletter subscription",
+        "rights": "All rights reserved.",
+        "privacy": "Privacy policy",
+        "terms": "Terms of use"
+    },
+    "activity": {
+        "title": "Currently studying"
+    }
+}
+

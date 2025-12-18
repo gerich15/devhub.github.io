@@ -1,0 +1,72 @@
+/* ===== LIGHT THEME ===== */
+[data-theme="light"] {
+    --bg-primary: #f8fafc;
+    --bg-secondary: #ffffff;
+    --bg-tertiary: #e2e8f0;
+    --accent: #0891b2;
+    --accent-hover: #0e7490;
+    --text-primary: #0f172a;
+    --text-secondary: #475569;
+    --text-muted: #94a3b8;
+    --border-color: #e2e8f0;
+    --shadow: rgba(0, 0, 0, 0.1);
+    --gradient: linear-gradient(135deg, #0891b2 0%, #0284c7 100%);
+}
+
+/* Light theme specific overrides */
+[data-theme="light"] .header {
+    background: rgba(248, 250, 252, 0.9);
+}
+
+[data-theme="light"] .loader {
+    background: var(--bg-primary);
+}
+
+[data-theme="light"] .code-highlight .keyword { color: #7c3aed; }
+[data-theme="light"] .code-highlight .string { color: #059669; }
+[data-theme="light"] .code-highlight .number { color: #dc2626; }
+[data-theme="light"] .code-highlight .comment { color: #9ca3af; }
+[data-theme="light"] .code-highlight .function { color: #2563eb; }
+[data-theme="light"] .code-highlight .property { color: #d97706; }
+
+[data-theme="light"] .tech-marquee {
+    background: linear-gradient(to top, var(--bg-primary), transparent);
+}
+
+[data-theme="light"] .interactive-bg-section {
+    background: linear-gradient(135deg, #0f172a 0%, #1e293b 100%);
+}
+
+[data-theme="light"] .benefit-card {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+[data-theme="light"] .benefit-card:hover {
+    background: rgba(255, 255, 255, 0.2);
+}
+
+[data-theme="light"] .interactive-content .section-title,
+[data-theme="light"] .benefit-card h3,
+[data-theme="light"] .benefit-card p {
+    color: #fff;
+}
+
+[data-theme="light"] .terminal-widget,
+[data-theme="light"] .activity-widget {
+    background: var(--bg-secondary);
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
+}
+
+/* Theme transition */
+* {
+    transition: background-color 0.3s ease, 
+                color 0.3s ease, 
+                border-color 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+/* Prevent transition on page load */
+.no-transition * {
+    transition: none !important;
+}
+
